@@ -1,0 +1,6 @@
+{
+  "name": "VALO PRICE CONVERTER",
+  "description": "Công cụ quy đổi giá skin VALORANT từ VP sang VNĐ và tìm tổ hợp gói nạp tối ưu chi phí nhất.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
